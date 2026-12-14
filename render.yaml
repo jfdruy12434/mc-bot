@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: minecraft-247-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node bot.js
+    envVars:
+      - key: MC_HOST
+        value: smp1-MhBq.aternos.me
+      - key: MC_PORT
+        value: "56537"
+      - key: MC_USERNAME
+        value: Bot247
+      - key: MC_AUTH
+        value: offline

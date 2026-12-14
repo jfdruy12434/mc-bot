@@ -1,0 +1,15 @@
+{
+  "name": "minecraft-247-bot",
+  "version": "1.0.0",
+  "description": "Minecraft bot that stays on a server 24/7 with auto-reconnect and anti-AFK",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.23.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
